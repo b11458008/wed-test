@@ -1,1 +1,1 @@
-{"rewrite":[{"source":"/(.*),"destination":"api/index.py"}]}
+{"rewrite":[{"source":"/(.*)","destination":"api/index.py"}]}
