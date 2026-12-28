@@ -8,7 +8,7 @@ def home():
 
 @app.route('/decision',methods=['GET','POST'])
 def descision():
-  data={"Inputs":{"input1":[{"Pregnancise":request.values['p1'],"glocose":request.values['p2'],"Outcome":1}]},"GlobelParameters":{}}
+  data={"Inputs":{"input1":[{"Pregnancise":request.values['p1'],"glocose":request.values['p2'],"glocose":request.values['p3'],"glocose":request.values['p4'],"glocose":request.values['p5'],"Outcome":1}]},"GlobelParameters":{}}
   body=str.encode(json.dumps(data))
   url='http://78e7aa04-731a-4fc9-9d33-1b8ebe7c6806.eastasia.azurecontainer.io/score'
   api_key='X7O9dxxHHZTXXxEfdlcyb4EezMuWMIXF'
