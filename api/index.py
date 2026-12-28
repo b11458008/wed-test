@@ -19,7 +19,7 @@ def descision():
 
   htmlstr="<html><body>"
   try:
-    response=urllib.request.yrlopen(req)
+    response=urllib.request.urlopen(req)
     result=json.loads(response.read())
     htmlstr=htmlstr + "according to your input datas the result is:"
     htmlstr=htmlstr + str(result['Resolts']['WebServiceOutput0'][0]['Scored Labels'])
