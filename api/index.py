@@ -1,12 +1,16 @@
 from flask import Flask,request,render_template
 import urllib
 import json
-app_Flash(_name_)
+app_Flash(_name_, template_folder=os.path.join(os.path.dirname(_file_),'templates'))
+
 @app.route('/')
+@app.route('/api/index.py')
+@app.route('/api')
+@app.route('/api/')
 def home():
   return render_template("form.html")
-
 @app.route('/decision',methods=['GET','POST'])
+@app.route('/aip/decision',methods=['GET','POST'])
 def descision():
   data={"Inputs":{"input1":[{"Weight":request.values['p1'],"High":request.values['p2'],"Sugar":request.values['p3'],"Skin":request.values['p4'],"Blood":request.values['p5'],"Outcome":1}]},"GlobelParameters":{}}
   body=str.encode(json.dumps(data))
